@@ -6,6 +6,7 @@ import React, { useState, useEffect, useCallback, useRef } from 'react'
 import { cn } from '@/lib/utils'
 import Image from 'next/image'
 import gsap from 'gsap'
+import MetaEventLink from '@/components/meta-event-link'
 
 const menuItems = [
     { name: 'Why Us', href: '#the-why' },
@@ -198,9 +199,12 @@ export const HeroHeader = () => {
                   size="lg"
                   className="rounded-xl p-6 px-12 text-base"
                 >
-                  <Link href="https://trade.astradelive.net/sign-up">
+                  <MetaEventLink
+                    href="https://trade.astradelive.net/sign-up"
+                    metaEvent="Lead"
+                  >
                     <span className="text-nowrap">Sign Up</span>
-                  </Link>
+                  </MetaEventLink>
                 </Button>
               </div>
             </div>
@@ -266,7 +270,13 @@ export const HeroHeader = () => {
                   <Link href="https://trade.astradelive.net/sign-in" onClick={closeMenu}>Login</Link>
                 </Button>
                 <Button asChild size="lg" className="w-full text-lg">
-                  <Link href="https://trade.astradelive.net/sign-up" onClick={closeMenu}>Sign Up</Link>
+                  <MetaEventLink
+                    href="https://trade.astradelive.net/sign-up"
+                    metaEvent="Lead"
+                    onClick={closeMenu}
+                  >
+                    Sign Up
+                  </MetaEventLink>
                 </Button>
               </div>
             </div>

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button'
 import Image from 'next/image'
 import { HeroHeader } from './header'
 import LogoCloud from '@/components/logo-cloud'
+import MetaEventLink from '@/components/meta-event-link'
 
 export default function HeroSection() {
     return (
@@ -46,9 +47,12 @@ export default function HeroSection() {
                         size="lg"
                         className="rounded-xl p-6 px-12 text-base"
                       >
-                        <Link href="https://trade.astradelive.net/sign-up">
+                        <MetaEventLink
+                          href="https://trade.astradelive.net/sign-up"
+                          metaEvent="Lead"
+                        >
                           <span className="text-nowrap">Start Trading</span>
-                        </Link>
+                        </MetaEventLink>
                       </Button>
                     </div>
                     <Button

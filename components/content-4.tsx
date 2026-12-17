@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button'
 import { ChevronRight } from 'lucide-react'
-import Link from 'next/link'
+import MetaEventLink from '@/components/meta-event-link'
 
 export default function ContentSection() {
     return (
@@ -26,9 +26,12 @@ export default function ContentSection() {
                 size="lg"
                 className="rounded-xl p-6 px-12 text-base"
               >
-                <Link href="https://trade.astradelive.net/sign-up">
+                <MetaEventLink
+                  href="https://trade.astradelive.net/sign-up"
+                  metaEvent="Lead"
+                >
                   <span className="text-nowrap">Start Trading</span>
-                </Link>
+                </MetaEventLink>
               </Button>
             </div>
           </div>

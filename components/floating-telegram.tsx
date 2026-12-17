@@ -1,9 +1,11 @@
 import Image from "next/image";
+import MetaEventLink from "@/components/meta-event-link";
 
 export default function FloatingTelegram() {
   return (
-    <a
+    <MetaEventLink
       href="https://t.me/costumerastrade"
+      metaEvent="Contact"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Contact us on Telegram"
@@ -16,6 +18,6 @@ export default function FloatingTelegram() {
         height={30}
         priority
       />
-    </a>
+    </MetaEventLink>
   );
 }
